@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "utah": {
+      "type": "http",
+      "url": "https://aithatsee.com/utah/mcp",
+      "headers": {
+        "Authorization": "Bearer ${env:UTAH_API_KEY}"
+      }
+    }
+  }
+}

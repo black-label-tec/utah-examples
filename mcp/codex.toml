@@ -1,0 +1,3 @@
+[mcp_servers.utah]
+url = "https://aithatsee.com/utah/mcp"
+bearer_token_env_var = "UTAH_API_KEY"
